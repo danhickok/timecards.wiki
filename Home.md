@@ -9,9 +9,9 @@ When time permits, I'd like to continue improving this application.  Here's a li
 * If you're like me and you want to create timecards for past dates - such as when you get back from vacation, and you want to make timecards that reflect your time off - you can do so by making new timecards and then changing the date.  Unfortunately, any activity you create for these historical timecards will be marked as "after midnight".  There ought to be an alternate way to create a batch of timecards that isn't affected by the "after midnight" feature - and would be quicker than creating them one at a time.
 * The status bar is an under-used feature.  I should look for additional ways to display information in the status bar.
 
-Looking further down the line, there are some plans for version 2.0:
+Looking further down the line, here are some plans for version 2.0:
 
 * The original goal was to make this application run in .NET Core rather than the legacy .NET Framework.  I really wanted this to be a cross-platform product, but I had to abandon that idea early on.
-* The UI ought to be replaced with a XAML-based set of forms.  XAML forms are vector-based rather than pixel-based, so they automatically scale properly on high-density displays.
+* The UI ought to be replaced with a XAML-based (WPF) set of forms.  XAML forms are vector-based rather than pixel-based, so they automatically scale properly on high-density displays.
 * A user table ought to be added to the database and a user ID added to the Timecards table so that a multi-user environment can be supported.
 * We've gone through all the trouble of using Entity Framework on SQLite, so it should be fairly easy to add an option to use a SQL Server data store.
